@@ -16,14 +16,12 @@ import {
   festival,
   filieres,
   heure,
-  jourLabel,
   lieuParId,
   projets,
 } from '../data/festival';
 import type {
   Categorie,
   Evenement,
-  JourDate,
   Lieu,
   Projet,
 } from '../data/festival';
